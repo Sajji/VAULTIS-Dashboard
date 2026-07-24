@@ -21,7 +21,7 @@ The name is an acronym for the seven data quality pillars the dashboard measures
 VAULTIS is a single-page application served by Collibra's built-in image hosting at:
 
 ```
-{your-collibra-url}/images/vaultis/index.html
+{your-collibra-url}/resources/images/vaultis/index.html
 ```
 
 It uses the **same browser session** as Collibra (same-origin cookies + CSRF token), so no separate authentication is required. All configuration is persisted back into Collibra as **Custom Statuses** with reserved name prefixes — no database, no server, no file system access needed.
