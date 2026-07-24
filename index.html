@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VAULTIS Scorecard</title>
+  <link rel="stylesheet" href="css/vaultis.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="brand-v">VAULTIS</span> Scorecard</div>
+    <nav class="nav">
+      <a href="#/exec">Executive</a>
+      <a href="#/assets">Asset deep dive</a>
+      <a href="#/qa">Q&amp;A</a>
+      <a href="#/admin">Admin</a>
+    </nav>
+    <span id="userBadge"></span>
+  </header>
+  <main>
+    <div id="view"></div>
+  </main>
+
+  <!-- Vendored libraries (no CDN — air-gapped safe) -->
+  <script src="vendor/chart.umd.min.js"></script>
+  <script src="vendor/xlsx.full.min.js"></script>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
